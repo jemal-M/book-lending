@@ -1,0 +1,1 @@
+{"version":3,"file":"User.d.ts","sourceRoot":"","sources":["../../src/models/User.ts"],"names":[],"mappings":"AAAA,OAAO,EAAe,QAAQ,EAAE,MAAM,UAAU,CAAC;AACjD,MAAM,WAAW,KAAM,SAAQ,QAAQ;IACnC,IAAI,EAAC;QAAC,IAAI,EAAC,MAAM,CAAC;KAAC,CAAC;IACpB,KAAK,EAAC;QAAC,IAAI,EAAC,MAAM,CAAA;KAAC,CAAA;CACtB;AAKD,eAAO,MAAM,IAAI;;;;;;cAAgC,CAAC"}

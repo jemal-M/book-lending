@@ -1,0 +1,4 @@
+/nodemodules
+/build
+/dist
+.env
